@@ -78,7 +78,7 @@ The Machine Learning model achieved approximately **83.33% test accuracy** durin
 
 **Note:** Model performance is based on the available dataset and test split. Predictions are estimates and should not be considered a medical diagnosis.
 
-## Screenshots
+📸 Application Screenshot
 
 ![Heart Disease Prediction 1](screenshot1.png)
 
