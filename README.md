@@ -1,28 +1,27 @@
 # ❤️ Heart Disease Prediction Using Machine Learning
 
-A Machine Learning web application that predicts the likelihood of heart disease based on patient health information. The application is built using Python, Scikit-learn, and Streamlit.
+A Machine Learning web application that predicts the possibility of heart disease based on medical input features. The project uses Logistic Regression and Streamlit to provide an interactive prediction interface.
 
-## 📌 About the Project
+## 🚀 Project Overview
 
-Heart Disease Prediction is a classification-based Machine Learning project designed to analyze health-related input features and estimate the likelihood of heart disease.
+Heart Disease Prediction is a beginner-friendly Machine Learning project developed using Python. It takes medical information from users and generates a prediction using a trained Logistic Regression model.
 
-The application allows users to enter patient information and receive a prediction through a simple and interactive web interface.
+**Note:** This application is for educational purposes only and is not a substitute for professional medical diagnosis.
 
 ## ✨ Features
 
-- User-friendly Streamlit interface.
-- Predicts the likelihood of heart disease.
-- Uses a trained Machine Learning model.
-- Applies feature scaling using StandardScaler.
-- Displays prediction results and probability.
-- Interactive input fields for patient information.
+- Predicts the possibility of heart disease.
+- Interactive user interface built with Streamlit.
+- Uses a trained Logistic Regression model.
+- Applies StandardScaler for feature scaling.
+- Displays prediction results through the web application.
 
 ## 🛠️ Technologies Used
 
 - **Programming Language:** Python
 - **Machine Learning:** Scikit-learn
-- **Data Processing:** Pandas, NumPy
 - **Model:** Logistic Regression
+- **Data Processing:** Pandas, NumPy
 - **Feature Scaling:** StandardScaler
 - **Web Application:** Streamlit
 - **Model Saving:** Pickle
@@ -40,9 +39,20 @@ Heart-Disease-Prediction/
 ├── model.pkl
 ├── scaler.pkl
 ├── requirements.txt
-├── .gitignore
-└── README.md
+├── README.md
+├── screenshot1.png
+└── screenshot2.png
 ```
+
+## 📸 Application Screenshots
+
+### Screenshot 1
+
+![Heart Disease Prediction Screenshot 1](screenshot1.png)
+
+### Screenshot 2
+
+![Heart Disease Prediction Screenshot 2](screenshot2.png)
 
 ## ⚙️ Installation and Setup
 
@@ -58,7 +68,7 @@ git clone https://github.com/armacreation/Heart-Disease-Prediction.git
 cd Heart-Disease-Prediction
 ```
 
-### 3. Install Dependencies
+### 3. Install Required Libraries
 
 ```bash
 pip install -r requirements.txt
@@ -72,17 +82,16 @@ streamlit run app.py
 
 The application will open in your web browser.
 
-## 📊 Model Performance
+## 📊 Model Information
 
-The Machine Learning model achieved approximately **83.33% test accuracy** during evaluation.
+- **Algorithm:** Logistic Regression
+- **Feature Scaling:** StandardScaler
+- **Dataset:** Heart Disease Dataset
+- **Reported Test Accuracy:** 83.33%
 
-**Note:** Model performance is based on the available dataset and test split. Predictions are estimates and should not be considered a medical diagnosis.
+## 🎯 Project Objective
 
-📸 Application Screenshot
-
-![Heart Disease Prediction 1](screenshot1.png)
-
-![Heart Disease Prediction 2](screenshot2.png)
+The main objective of this project is to understand and implement Machine Learning concepts, including data preprocessing, feature scaling, model training, prediction, and deployment through an interactive web application.
 
 ## 👩‍💻 Developer
 
@@ -94,6 +103,4 @@ BS Artificial Intelligence Student
 
 ---
 
-⭐ If you find this project interesting, feel free to explore the repository!
-
-*Always learning, building, and growing in Artificial Intelligence. 🚀*
+⭐ If you find this project useful, consider giving it a star!
